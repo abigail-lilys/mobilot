@@ -11,7 +11,7 @@ import android.widget.Button;
 import android.widget.FrameLayout;
 
 import androidx.annotation.NonNull;
-import androidx.appcompat.app.AppCompatActivity;
+import androidx.fragment.app.FragmentActivity;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentManager;
 
@@ -29,7 +29,7 @@ import java.util.Date;
 import java.util.List;
 import java.util.Set;
 
-public class GameRuntimeActivity extends AppCompatActivity implements GodotHost {
+public class GameRuntimeActivity extends FragmentActivity implements GodotHost {
     private GodotFragment godotFragment;
     private String pckPath;
     private String driver = "opengl3";
